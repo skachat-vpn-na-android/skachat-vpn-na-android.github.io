@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skachat-vpn-na-android.github.io/sitemap.xml
